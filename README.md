@@ -64,4 +64,5 @@ The project includes:
 See `Customer_Churn_Analysis_Report.pdf` for the complete analytics report.
 
 ## Author
-Data Analytics Internship – Task 2
+## Author
+**Sai Sahithi Anamala**
