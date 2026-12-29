@@ -64,5 +64,4 @@ The project includes:
 See `Customer_Churn_Analysis_Report.pdf` for the complete analytics report.
 
 ## Author
-## Author
 **Sai Sahithi Anamala**
